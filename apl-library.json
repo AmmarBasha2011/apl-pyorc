@@ -1,0 +1,20 @@
+{
+  "name": "pyorc",
+  "package": "pyorc",
+  "version": "1.0.0",
+  "title": "مكتبة pyorc — مكتبة pyorc للغة APL للغة APL",
+  "description": "مكتبة pyorc للغة APL. كلمات عربية للغة APL تلف حزمة pyorc.",
+  "entry": "pyorc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyorc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyorc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyorc"
+}
