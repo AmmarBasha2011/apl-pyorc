@@ -3,7 +3,7 @@
  "package": "pyorc",
  "version": "1.0.0",
  "title": "مكتبة pyorc للغة APL",
- "description": "مكتبة pyorc للغة APL. كلمات عربية للغة APL تلف حزمة pyorc.",
+ "description": "قراءة ملفات ORC وكتابتها بأسماء عربية: الأنواع والمرشّحات.",
  "entry": "pyorc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
